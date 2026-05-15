@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | ZENITH ANIME</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/index.css">
+  <link rel="stylesheet" href="styles/features.css">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-image: url('images/hero-bg.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .login-container {
+      width: 100%;
+      max-width: 450px;
+      padding: 40px;
+      text-align: center;
+    }
+    .login-form .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .login-form label {
+      display: block;
+      color: var(--neon-cyan);
+      margin-bottom: 5px;
+      font-family: var(--font-heading);
+      letter-spacing: 1px;
+    }
+    .login-form input {
+      width: 100%;
+      padding: 12px;
+      background: rgba(0,0,0,0.6);
+      border: 1px solid var(--neon-purple);
+      color: #fff;
+      border-radius: 4px;
+      outline: none;
+      transition: all 0.3s;
+    }
+    .login-form input:focus {
+      border-color: var(--neon-pink);
+      box-shadow: var(--glow-pink);
+    }
+    .login-btn {
+      width: 100%;
+      margin-top: 10px;
+    }
+    .error-msg {
+      color: var(--neon-pink);
+      margin-bottom: 15px;
+      display: none;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-trail"></div>
+
+  <div class="glass login-container">
+    <h2 class="logo" style="margin-bottom: 10px;">ZENITH ANIME</h2>
+    <p style="color: var(--text-secondary); margin-bottom: 30px;">Access the mainframe.</p>
+    
+    <div id="login-error" class="error-msg">Invalid credentials.</div>
+    
+    <form class="login-form" id="login-form">
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="username" required placeholder="Enter your ID">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-primary login-btn">INITIALIZE LOGIN</button>
+    </form>
+    <div style="margin-top: 20px;">
+      <a href="index.html" class="btn btn-outline" style="width: 100%; font-size: 0.8rem; padding: 10px;">Return to Hub</a>
+    </div>
+  </div>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
